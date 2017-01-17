@@ -1,5 +1,14 @@
 Welcome to the inverstinfo wiki!
 
+--------------------
+git add -u
+
+git commit -m "first commit"
+
+git push -u origin master
+
+--------------------
+
 
 可以先清除本地文件夹下的git文件，然后在重新初始化新建的git仓库
 
